@@ -1,0 +1,41 @@
+# ---- Secrets ----
+.env
+*.key
+groq_key*
+*api_key*
+
+# ---- Downloaded data (re-fetched by the scripts/notebooks) ----
+SST-2/
+SST-2.zip
+GLUE/
+
+# ---- Generated data ----
+down_sampled/
+aug.csv
+tmp.csv
+data_count.csv
+
+# ---- Experiment outputs ----
+results/
+*.pt
+*.ckpt
+wandb/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- Not part of the portfolio project ----
+CLAUDE.md
+Two-stage finetuning presentation.pptx
